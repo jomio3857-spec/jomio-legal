@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f2">
+  <meta name="description" content="Learn how to delete your Jomio account and the data associated with it.">
+  <title>Account Deletion — Jomio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #f5f5f2;
+      --surface: #ffffff;
+      --ink: #191b19;
+      --muted: #686d66;
+      --line: #e7e9e3;
+      --accent: #a92b40;
+      --accent-soft: #fbf1f2;
+      --max: 980px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--page); color: var(--ink);
+      font: 16px/1.75 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 3px solid rgba(169,43,64,.25); outline-offset: 3px; border-radius: 4px; }
+    .wrap { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    header { padding: 28px 0 18px; border-bottom: 1px solid var(--line); }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: -.03em;
+    }
+    .brand-mark {
+      display: grid; place-items: center; width: 38px; height: 38px;
+      border-radius: 12px; background: var(--accent); color: white;
+      font-size: 18px; font-weight: 800; box-shadow: 0 5px 14px rgba(169,43,64,.18);
+    }
+    .hero {
+      position: relative; overflow: hidden; padding: 54px 48px 44px;
+      margin: 28px 0 18px; border: 1px solid #eee4e4; border-radius: 22px;
+      background: linear-gradient(135deg, #fff 0%, #fff 62%, #fbf1f2 100%);
+    }
+    .hero::after {
+      content: "J"; position: absolute; right: 34px; bottom: -78px;
+      color: rgba(169,43,64,.055); font-size: 290px; line-height: 1;
+      font-weight: 850; letter-spacing: -.1em; pointer-events: none;
+    }
+    .hero > * { position: relative; z-index: 1; }
+    .eyebrow { margin: 0 0 10px; color: var(--accent); font-size: 12px; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    h1 { max-width: 700px; margin: 0; font-size: clamp(2.25rem, 6vw, 3.65rem); line-height: 1.08; letter-spacing: -.065em; font-weight: 760; }
+    .intro { max-width: 680px; margin: 18px 0 0; color: var(--muted); font-size: 1.08rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 22px; color: var(--muted); font-size: .88rem; }
+    .meta span { display: inline-flex; align-items: center; gap: 7px; }
+    .meta span::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+    .layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 24px; align-items: start; padding: 12px 0 76px; }
+    aside {
+      position: sticky; top: 22px; padding: 22px 20px; background: var(--surface);
+      border: 1px solid var(--line); border-radius: 17px; box-shadow: 0 8px 28px rgba(25,27,25,.035);
+    }
+    aside h2 { margin: 0 0 12px; color: var(--muted); font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; }
+    aside ol { margin: 0; padding: 0; list-style: none; }
+    aside li + li { margin-top: 5px; }
+    aside a { display: block; padding: 5px 0; color: var(--muted); font-size: .9rem; text-decoration: none; }
+    aside a:hover { color: var(--accent); }
+    article {
+      min-width: 0; padding: clamp(26px, 5vw, 54px); background: var(--surface);
+      border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 10px 34px rgba(25,27,25,.035);
+    }
+    section + section { margin-top: 34px; padding-top: 30px; border-top: 1px solid var(--line); }
+    section h2 { margin: 0 0 12px; font-size: 1.24rem; line-height: 1.35; letter-spacing: -.03em; }
+    section h2::before {
+      content: ""; display: inline-block; width: 4px; height: 17px; margin: 0 11px 0 0;
+      vertical-align: -2px; border-radius: 4px; background: var(--accent);
+    }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    ol.steps, ul { margin: 12px 0 0; padding-left: 23px; }
+    li { margin: 9px 0; padding-left: 4px; }
+    li::marker { color: var(--accent); font-weight: 700; }
+    .method {
+      margin-top: 18px; padding: 22px; border: 1px solid var(--line);
+      border-radius: 15px; background: #fcfcfb;
+    }
+    .method-label { margin: 0 0 5px; color: var(--accent); font-size: .76rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
+    .method h3 { margin: 0 0 8px; font-size: 1.08rem; letter-spacing: -.02em; }
+    .note { margin-top: 18px; padding: 17px 19px; border-radius: 12px; background: var(--accent-soft); color: #542630; }
+    .note p { margin: 0; }
+    .contact {
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+      margin-top: 18px; padding: 22px; border: 1px solid var(--line); border-radius: 15px; background: #fcfcfb;
+    }
+    .contact strong { display: block; margin-bottom: 4px; }
+    footer { padding: 0 0 34px; color: var(--muted); font-size: .85rem; }
+    footer .foot-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 20px; border-top: 1px solid var(--line); padding-top: 20px; }
+    @media (max-width: 720px) {
+      .wrap { width: min(100% - 28px, var(--max)); }
+      header { padding-top: 18px; }
+      .hero { padding: 34px 24px 28px; margin-top: 18px; }
+      .hero::after { right: 8px; bottom: -44px; font-size: 190px; }
+      .layout { grid-template-columns: 1fr; gap: 14px; padding-top: 10px; }
+      aside { position: static; padding: 16px 18px; }
+      aside ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 14px; }
+      article { padding: 25px 21px; }
+      section + section { margin-top: 28px; padding-top: 24px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  .plain-instruction { margin-top: 14px; padding: 14px 16px; background: #f8f4f1; border-radius: 12px; line-height: 1.7; }
+  </style>
+</head>
+<body id="top">
+  <div class="wrap">
+    <header>
+      <a class="brand" href="privacy-policy.html" aria-label="Jomio Privacy Policy">
+        <span class="brand-mark" aria-hidden="true">J</span>
+        <span>Jomio</span>
+      </a>
+    </header>
+
+    <div class="hero">
+      <p class="eyebrow">Your data · Your choice</p>
+      <h1>Delete your account</h1>
+      <p class="intro">You can delete your Jomio account from the app, or request deletion by email if you cannot access the app.</p>
+      <div class="meta">
+        <span>App: Jomio</span>
+        <span>Android · com.jomio.app</span>
+        <span>Developer: Ariful Islam</span>
+      </div>
+    </div>
+
+    <div class="layout">
+      <aside aria-label="Table of contents">
+        <h2>On this page</h2>
+        <ol>
+          <li><a href="#in-app">Delete in the app</a></li>
+          <li><a href="#email-request">Request by email</a></li>
+          <li><a href="#deleted">What is deleted</a></li>
+          <li><a href="#retained">What may remain</a></li>
+          <li><a href="#help">Need help?</a></li>
+        </ol>
+      </aside>
+
+      <article>
+        <section id="in-app">
+          <h2>01. Delete your account in the app</h2>
+          <p>This is the direct way to delete your Jomio account:</p>
+          <ol class="steps">
+            <li>Open Jomio and log in to the account you want to delete.</li>
+            <li>Go to <strong>Settings</strong>.</li>
+            <li>Tap <strong>Delete my account</strong>.</li>
+            <li>Review the prompt and confirm <strong>Delete permanently</strong>.</li>
+          </ol>
+          <div class="note">
+            <p><strong>Before you continue:</strong> If you have offline changes that are still pending or have failed, the app asks you to sync or resolve them first.</p>
+          </div>
+        </section>
+
+        <section id="email-request">
+          <h2>02. Request deletion without the app</h2>
+          <p>If you cannot access Jomio, send an email from the email address registered to your account. Use the subject <strong>Delete my Jomio account</strong>.</p>
+          <div class="method">
+            <p class="method-label">Email request</p>
+            <h3>Send your deletion request</h3>
+            <p><span>jomio3857@gmail.com</span></p>
+            <p class="plain-instruction">Send your request manually to <strong>jomio3857@gmail.com</strong> from the email address registered to your Jomio account. Use the subject <strong>Delete my Jomio account</strong>.</p>
+          </div>
+          <p style="margin-top:16px">We verify that the request comes from the account owner and complete the deletion within 30 days, then confirm by email.</p>
+        </section>
+
+        <section id="deleted">
+          <h2>03. What is deleted</h2>
+          <p>When your account is deleted, the following account information and cloud data are deleted:</p>
+          <ul>
+            <li>Your account and login email.</li>
+            <li>Cloud financial records, including transactions, budgets, goals, reminders and custom categories.</li>
+            <li>Settings, AI consent and AI usage counts.</li>
+            <li>Uploaded receipt files.</li>
+          </ul>
+        </section>
+
+        <section id="retained">
+          <h2>04. What may remain temporarily</h2>
+          <p>We do not keep your account data after deletion. However, backups maintained by our hosting provider may retain data for a limited period until those backups are overwritten.</p>
+          <p>Records stored only on your phone in guest mode are removed when you uninstall the app or clear its data.</p>
+        </section>
+
+        <section id="help">
+          <h2>05. Need help?</h2>
+          <p>If you have trouble with the deletion steps or have a question about your request, contact Jomio support.</p>
+          <div class="contact"><strong>Ariful Islam · Jomio Support</strong><p>Contact email: jomio3857@gmail.com</p></div>
+          <p style="margin-top:18px">For details about information handled by Jomio, read the <a href="privacy-policy.html">Privacy Policy</a>.</p>
+        </section>
+      </article>
+    </div>
+
+    <footer>
+      <div class="foot-inner">
+        <span>© 2026 Jomio</span>
+        <span><a href="privacy-policy.html">Privacy Policy</a></span>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

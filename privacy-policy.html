@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f6">
+  <meta name="description" content="Learn how Jomio handles your account, financial records, receipts and optional AI features.">
+  <title>Privacy Policy — Jomio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #f5f5f2;
+      --surface: #ffffff;
+      --ink: #191b19;
+      --muted: #686d66;
+      --line: #e7e9e3;
+      --accent: #a92b40;
+      --accent-soft: #fbf1f2;
+      --max: 980px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font: 16px/1.75 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible { outline: 3px solid rgba(169,43,64,.25); outline-offset: 3px; border-radius: 4px; }
+    .wrap { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    header { padding: 28px 0 18px; border-bottom: 1px solid var(--line); }
+    .brand {
+      display: inline-flex; align-items: center; gap: 10px;
+      color: var(--ink); text-decoration: none; font-weight: 750; letter-spacing: -.03em;
+    }
+    .brand-mark {
+      display: grid; place-items: center; width: 38px; height: 38px;
+      border-radius: 12px; background: var(--accent); color: white;
+      font-size: 18px; font-weight: 800;
+      box-shadow: 0 5px 14px rgba(169,43,64,.18);
+    }
+    .eyebrow {
+      margin: 0 0 10px; color: var(--accent); font-size: 12px;
+      font-weight: 750; letter-spacing: .12em; text-transform: uppercase;
+    }
+    .hero {
+      position: relative; overflow: hidden; padding: 54px 48px 44px;
+      margin: 28px 0 18px; border: 1px solid #eee4e4; border-radius: 22px;
+      background: linear-gradient(135deg, #fff 0%, #fff 62%, #fbf1f2 100%);
+    }
+    .hero::after {
+      content: "J"; position: absolute; right: 34px; bottom: -78px;
+      color: rgba(169,43,64,.055); font-size: 290px; line-height: 1;
+      font-weight: 850; letter-spacing: -.1em; pointer-events: none;
+    }
+    .hero > * { position: relative; z-index: 1; }
+    h1 {
+      max-width: 700px; margin: 0; font-size: clamp(2.25rem, 6vw, 3.65rem);
+      line-height: 1.08; letter-spacing: -.065em; font-weight: 760;
+    }
+    .intro { max-width: 680px; margin: 18px 0 0; color: var(--muted); font-size: 1.08rem; }
+    .meta {
+      display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 22px;
+      color: var(--muted); font-size: .88rem;
+    }
+    .meta span { display: inline-flex; align-items: center; gap: 7px; }
+    .meta span::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
+    .layout {
+      display: grid; grid-template-columns: 230px minmax(0, 1fr);
+      gap: 24px; align-items: start; padding: 12px 0 76px;
+    }
+    aside {
+      position: sticky; top: 22px; padding: 22px 20px;
+      background: var(--surface); border: 1px solid var(--line); border-radius: 17px;
+      box-shadow: 0 8px 28px rgba(25,27,25,.035);
+    }
+    aside h2 { margin: 0 0 12px; font-size: .78rem; color: var(--muted); letter-spacing: .1em; text-transform: uppercase; }
+    aside ol { margin: 0; padding: 0; list-style: none; }
+    aside li + li { margin-top: 5px; }
+    aside a {
+      display: block; padding: 5px 0; color: var(--muted);
+      font-size: .86rem; text-decoration: none;
+    }
+    aside a:hover { color: var(--accent); }
+    article {
+      min-width: 0; padding: clamp(26px, 5vw, 54px);
+      background: var(--surface); border: 1px solid var(--line); border-radius: 20px;
+      box-shadow: 0 10px 34px rgba(25,27,25,.035);
+    }
+    section + section { margin-top: 34px; padding-top: 30px; border-top: 1px solid var(--line); }
+    section h2 { margin: 0 0 12px; font-size: 1.24rem; line-height: 1.35; letter-spacing: -.03em; }
+    section h2::before {
+      content: ""; display: inline-block; width: 4px; height: 17px;
+      margin: 0 11px 0 0; vertical-align: -2px; border-radius: 4px;
+      background: var(--accent);
+    }
+    p { margin: 0 0 12px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 10px 0 0; padding-left: 22px; }
+    li { padding-left: 4px; margin: 8px 0; }
+    li::marker { color: var(--accent); }
+    .note {
+      margin-top: 18px; padding: 16px 18px; border-radius: 12px;
+      background: var(--accent-soft); color: #542630;
+    }
+    .note p { margin: 0; }
+    .contact {
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+      margin-top: 18px; padding: 22px; border: 1px solid var(--line);
+      border-radius: 15px; background: #fcfcfb;
+    }
+    .contact strong { display: block; margin-bottom: 4px; }
+    .action-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+    .action-links a {
+      display: inline-flex; align-items: center; min-height: 42px;
+      padding: 9px 14px; border: 1px solid var(--line); border-radius: 10px;
+      color: var(--ink); text-decoration: none; font-size: .9rem; font-weight: 650;
+      background: #fff;
+    }
+    .action-links a:hover { border-color: #d6b7bd; color: var(--accent); }
+    footer { padding: 0 0 34px; color: var(--muted); font-size: .85rem; }
+    footer .foot-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 20px; border-top: 1px solid var(--line); padding-top: 20px; }
+    @media (max-width: 720px) {
+      .wrap { width: min(100% - 28px, var(--max)); }
+      header { padding-top: 18px; }
+      .hero { padding: 34px 24px 28px; margin-top: 18px; }
+      .hero::after { right: 8px; bottom: -44px; font-size: 190px; }
+      .layout { grid-template-columns: 1fr; gap: 14px; padding-top: 10px; }
+      aside { position: static; padding: 16px 18px; }
+      aside ol { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 14px; }
+      article { padding: 25px 21px; }
+      section + section { margin-top: 28px; padding-top: 24px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body id="top">
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#top" aria-label="Jomio privacy policy">
+        <span class="brand-mark" aria-hidden="true">J</span>
+        <span>Jomio</span>
+      </a>
+    </header>
+
+    <div class="hero">
+      <p class="eyebrow">Privacy &amp; transparency</p>
+      <h1>Privacy Policy</h1>
+      <p class="intro">This page explains what information Jomio handles, why it is used, and the choices available to you when you use the app.</p>
+      <div class="meta">
+        <span>Effective 11 December 2026</span>
+        <span>Android app · com.jomio.app</span>
+        <span>Developer: Ariful Islam</span>
+      </div>
+    </div>
+
+    <div class="layout">
+      <aside aria-label="Table of contents">
+        <h2>On this page</h2>
+        <ol>
+          <li><a href="#guest">Guest use</a></li>
+          <li><a href="#account-data">Account data</a></li>
+          <li><a href="#ai">Optional AI</a></li>
+          <li><a href="#device">Device features</a></li>
+          <li><a href="#not-do">What we don't do</a></li>
+          <li><a href="#providers">Service providers</a></li>
+          <li><a href="#security">Security</a></li>
+          <li><a href="#deletion">Retention &amp; deletion</a></li>
+          <li><a href="#children">Children</a></li>
+          <li><a href="#changes">Changes</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ol>
+      </aside>
+
+      <article>
+        <section id="guest">
+          <h2>01. Using Jomio without an account</h2>
+          <p>If you use Jomio as a guest, the records you create are stored only on your device. They are not sent to us.</p>
+        </section>
+
+        <section id="account-data">
+          <h2>02. Information processed when you create an account</h2>
+          <p>When you register and use a Jomio account, the app processes the following information:</p>
+          <ul>
+            <li><strong>Account information:</strong> your email address and password. Password authentication is handled by our authentication provider; your password is not visible to us.</li>
+            <li><strong>Financial information you enter:</strong> transactions (including amount, description, date and category), budgets, goals, payment reminders, custom categories and app settings. These records are synced to our cloud database so you can access them across devices.</li>
+            <li><strong>Receipts:</strong> images or PDF files that you choose to upload are stored in private storage associated with your account.</li>
+            <li><strong>AI usage counts:</strong> the number of AI requests made each day, used to enforce the app's daily AI usage limit.</li>
+          </ul>
+        </section>
+
+        <section id="ai">
+          <h2>03. Optional AI features</h2>
+          <p>AI features are off until you enable them in Settings. If you choose to use an AI feature, Jomio sends the information needed for that feature to Google's Gemini API through our server. This may include:</p>
+          <ul>
+            <li>Text you enter for transaction extraction.</li>
+            <li>A receipt image you select for receipt reading.</li>
+            <li>This month's aggregate totals for AI insights, including income, expenses, transaction count and top spending categories.</li>
+          </ul>
+          <p>Google processes this information under the terms that apply to its Gemini API. AI-generated results are suggestions. You review each transaction before it is saved, and you can report an AI result from inside the app.</p>
+        </section>
+
+        <section id="device">
+          <h2>04. Camera, photos and notifications</h2>
+          <p>The camera and photo picker are used only when you choose to scan or attach a receipt. Payment reminders are scheduled as local notifications on your device.</p>
+        </section>
+
+        <section id="not-do">
+          <h2>05. What we do not do</h2>
+          <ul>
+            <li>We do not sell your data or share it for advertising.</li>
+            <li>Jomio contains no advertisements and does not use third-party analytics or tracking SDKs.</li>
+          </ul>
+        </section>
+
+        <section id="providers">
+          <h2>06. Service providers</h2>
+          <p>Jomio uses the following providers to deliver selected app features:</p>
+          <ul>
+            <li><strong>Supabase:</strong> authentication, database, file storage and server functions.</li>
+            <li><strong>Google (Gemini API):</strong> processing for AI features that you choose to use.</li>
+          </ul>
+        </section>
+
+        <section id="security">
+          <h2>07. Security</h2>
+          <p>Data is transmitted over HTTPS. Database rules are designed to restrict each record and receipt to its owner's account. Your login session is stored in the device's secure storage, and Android backup of app data is disabled.</p>
+        </section>
+
+        <section id="deletion">
+          <h2>08. Data retention and deletion</h2>
+          <p>We keep your cloud data while your account exists. You can request permanent deletion of your account, cloud financial records, settings and receipts at any time from the app (Settings → Delete account), or by following the instructions on our <a href="delete-account.html">Account deletion instructions</a>.</p>
+          <p>Backups maintained by our hosting provider may retain deleted data for a limited period before those backups are overwritten.</p>
+        </section>
+
+
+        
+
+        <section id="children">
+          <h2>09. Children</h2>
+          <p>Jomio is not directed at children under 13, and we do not knowingly collect personal information from children under 13.</p>
+        </section>
+
+        <section id="changes">
+          <h2>10. Changes to this policy</h2>
+          <p>When this policy changes, we will update the effective date shown at the top of this page. Significant changes will also be noted in the app.</p>
+        </section>
+
+        <section id="contact">
+          <h2>11. Contact</h2>
+          <p>If you have questions about this policy or how your information is handled, contact the developer:</p>
+          <div class="contact"><strong>Ariful Islam · Jomio</strong><p>Contact email: jomio3857@gmail.com</p></div>
+        </section>
+
+        <div class="note">
+          <p><strong>Your choice matters.</strong> You can keep using Jomio as a guest without creating an account, and optional AI features remain off until you enable them.</p>
+        </div>
+      </article>
+    </div>
+
+    <footer>
+      <div class="foot-inner">
+        <span>© 2026 Jomio</span>
+        <span><a href="delete-account.html">Account deletion</a></span>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
